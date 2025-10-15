@@ -15,7 +15,7 @@ export const team = [
     id: 3,
     name: "Shae Le",
     role: "TECH LEAD",
-    image: "./public/images/shae.png",
+    image: "/images/shae.png",
   },
   {
     id: 4,
